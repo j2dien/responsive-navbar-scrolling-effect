@@ -94,7 +94,19 @@ a {
   color: var(--first-color);
 }
 
+.nav__toggle {
+  font-size: 1.5rem;
+  color: var(--white-color);
+  border: none;
+  background: none;
+  outline: none;
+  cursor: pointer;
+}
+
 /* Navigation for mobile devices */
+@media (width <= 1150px) {
+  
+}
 
 /* Show-menu */
 
